@@ -1,0 +1,255 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+:root{
+--forest-dark:#1B3A2B;
+--forest-green:#2F6F3E;
+--leaf-green:#6DBE45;
+--earth-brown:#8B5E3C;
+--nature-sand:#F4F1E8;
+}
+
+body{
+line-height:1.6;
+background:var(--nature-sand);
+color:var(--forest-dark);
+}
+
+/* NAVBAR */
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:rgba(27,58,43,0.95);
+color:white;
+position:fixed;
+width:100%;
+z-index:10;
+}
+
+.logo{
+font-size:26px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.nav-links{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:var(--leaf-green);
+}
+
+/* BUTTON */
+.donate-btn{
+background:var(--leaf-green);
+border:none;
+padding:10px 20px;
+color:white;
+cursor:pointer;
+border-radius:5px;
+transition:0.3s;
+}
+
+.donate-btn:hover{
+background:var(--forest-green);
+}
+
+/* HERO SLIDER */
+.hero{
+height:100vh;
+position:relative;
+overflow:hidden;
+}
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+background-size:cover;
+background-position:center;
+opacity:0;
+transition:opacity 1s;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.slide::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+}
+
+.slide.active{
+opacity:1;
+}
+
+.hero-content{
+position:relative;
+background:rgba(27,58,43,0.7);
+padding:40px;
+border-radius:10px;
+text-align:center;
+color:white;
+max-width:500px;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:10px;
+}
+
+.hero button{
+background:var(--leaf-green);
+border:none;
+padding:12px 25px;
+color:white;
+cursor:pointer;
+border-radius:6px;
+transition:0.3s;
+}
+
+.hero button:hover{
+background:var(--forest-green);
+}
+
+/* SECTIONS */
+section{
+padding:100px 80px;
+text-align:center;
+}
+
+/* ABOUT */
+.about{
+background:#fff;
+}
+
+/* PROGRAM CARDS */
+.cards{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+width:260px;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card i{
+font-size:40px;
+color:var(--leaf-green);
+margin-bottom:10px;
+}
+
+/* DONATION */
+.donation{
+background:#f0f5ef;
+}
+
+.donation-cards{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+margin-top:30px;
+}
+
+.donate-card{
+background:white;
+padding:30px;
+border-radius:12px;
+width:220px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.donate-card h3{
+color:var(--forest-green);
+font-size:28px;
+}
+
+.donate-card button{
+background:var(--leaf-green);
+border:none;
+padding:10px 20px;
+margin-top:10px;
+color:white;
+cursor:pointer;
+border-radius:5px;
+transition:0.3s;
+}
+
+.donate-card button:hover{
+background:var(--forest-green);
+}
+
+/* CONTACT */
+.contact{
+background:white;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:420px;
+margin:auto;
+}
+
+input, textarea{
+padding:12px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+form button{
+background:var(--leaf-green);
+color:white;
+border:none;
+padding:12px;
+border-radius:5px;
+transition:0.3s;
+}
+
+form button:hover{
+background:var(--forest-green);
+}
+
+/* FOOTER */
+footer{
+background:var(--forest-dark);
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
